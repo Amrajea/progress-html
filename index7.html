@@ -3,6 +3,16 @@
 <title>Buttons</title>
 </head>
 <body>
-<a href="https://wayland.freedesktop.org/">click me</a>
+<a href="https://wayland.freedesktop.org/">
+<button style="background-color: bfa129; border-radius: 30px;">Click To Open Wayland Official Page</button>
+</a>
+<p id="som"> Hello bro</p>
+<button style="background-color: bfa129; color:5170ff; border-radius: 30px;" onclick="dosomething()">click me</button>
+
+<script>
+function dosomething(){
+document.getElementById("som").innerHTML = "Good Evening."
+}
+</script>
 </body>
 </html>
